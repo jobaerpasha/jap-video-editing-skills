@@ -1,6 +1,8 @@
 # JAP Video Editing Skills
 
-A growing collection of video editing skills for Codex. Each skill gives Codex instructions for a particular editing style or task. Choose a skill that fits your video and reuse it across projects.
+A growing collection of reusable instructions that help AI agents edit videos. Choose a skill for the style or task you need, then use it across projects.
+
+You can use these skills with **Codex, Claude Code, OpenCode, Antigravity**, or any other agentic CLI that can read local files and run terminal commands.
 
 ## Available skills
 
@@ -11,18 +13,27 @@ A growing collection of video editing skills for Codex. Each skill gives Codex i
 ## Get started
 
 1. [Download the collection](https://github.com/jobaerpasha/jap-video-editing-skills/archive/refs/heads/main.zip) and extract the ZIP file.
-2. Open the folder for your chosen skill in Codex. Keep the files in that folder together.
-3. Follow the setup instructions in the skill’s `SKILL.md` file. The tools you need may vary by skill.
-4. Attach your video or share its local file path with Codex. Tell Codex which skill to use and what you want to change.
+2. Open your chosen skill’s folder in your agent, or start the agent from that folder in a terminal.
+3. Ask the agent to read `SKILL.md` and follow the setup instructions. Each skill may need different tools.
+4. Attach your video or give the agent its local file path. Describe the edit you want.
+
+If your agent doesn’t find the skill automatically, give it the full path to `SKILL.md`.
 
 ## Example using JAP MonoGold
 
-Open the `jap-monogold` folder and paste the [installation prompt](jap-monogold/Install%20.txt) into Codex. Once setup is complete, attach your video and try this prompt.
+Open the `jap-monogold` folder and send this prompt to your agent.
 
 ```text
-Use $jap-monogold to edit this video.
-Start with the editing plan and wait for my approval.
-Show me preview frames before making the final video.
+Read SKILL.md and follow the setup instructions for JAP MonoGold.
+Check which tools are already installed and tell me when the skill is ready.
 ```
 
-MonoGold lets you review the plan and still frames from your footage before Codex exports the finished video. See the [setup guide](jap-monogold/SKILL.md#one-time-installation) or the [full editing prompt](jap-monogold/Video%20Editing%20Prompt.txt) for more detail.
+Once setup is complete, share your video and try this prompt.
+
+```text
+Follow SKILL.md to edit this video in the JAP MonoGold style.
+Show me the editing plan and wait for my approval.
+Then show me preview frames and wait for my approval before making the final video.
+```
+
+See the [MonoGold setup guide](jap-monogold/SKILL.md#one-time-installation) for manual installation instructions.
