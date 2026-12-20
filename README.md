@@ -1,28 +1,23 @@
 # JAP Video Editing Skills
 
-**JAP MonoGold** is a Codex skill for editing videos where someone speaks to the camera. It gives your footage a high-contrast black-and-white look and highlights key words with animated gold text.
+A growing collection of video editing skills for Codex. Each skill gives Codex instructions for a particular editing style or task. Choose a skill that fits your video and reuse it across projects.
 
-You review the editing plan and preview frames before Codex makes the final video.
+## Available skills
 
-## How it works
-
-1. **Plan** — Codex transcribes the speech on your computer and suggests where to add text, graphics, and transitions. You can ask for changes or approve the plan.
-2. **Preview** — Codex shows you still frames from your own video so you can check the look and text placement. You approve the frames before editing continues.
-3. **Make the video** — Codex applies the approved edits, checks the result, and exports the video at its original resolution, aspect ratio, and frame rate.
+| Skill | Best for | Style |
+| --- | --- | --- |
+| [JAP MonoGold](jap-monogold/) | Videos where someone speaks to the camera | Black-and-white footage with animated gold text |
 
 ## Get started
 
-You need your own video and Codex with access to local files and a terminal.
+1. [Download the collection](https://github.com/jobaerpasha/jap-video-editing-skills/archive/refs/heads/main.zip) and extract the ZIP file.
+2. Open the folder for your chosen skill in Codex. Keep the files in that folder together.
+3. Follow the setup instructions in the skill’s `SKILL.md` file. The tools you need may vary by skill.
+4. Attach your video or share its local file path with Codex. Tell Codex which skill to use and what you want to change.
 
-1. [Download the ZIP](https://github.com/jobaerpasha/jap-video-editing-skills/archive/refs/heads/main.zip) and extract it.
-2. Open the `jap-monogold` folder in Codex. Keep all the files inside it together.
-3. Copy the [installation prompt](jap-monogold/Install%20.txt) and paste it into Codex. Wait for Codex to confirm the skill is ready.
+## Example using JAP MonoGold
 
-Setup uses Python 3.10 or newer, Node.js, FFmpeg, and FFprobe. The first setup downloads Whisper large-v3 for local transcription. For manual setup on Windows, macOS, or Linux, see the [installation guide](jap-monogold/SKILL.md#one-time-installation).
-
-## Edit your first video
-
-Attach your video in Codex or give it the file path. Then paste this prompt.
+Open the `jap-monogold` folder and paste the [installation prompt](jap-monogold/Install%20.txt) into Codex. Once setup is complete, attach your video and try this prompt.
 
 ```text
 Use $jap-monogold to edit this video.
@@ -30,4 +25,4 @@ Start with the editing plan and wait for my approval.
 Show me preview frames before making the final video.
 ```
 
-For more control, use the [detailed editing prompt](jap-monogold/Video%20Editing%20Prompt.txt). You can also read the [editing preferences](jap-monogold/references/preferences.md) to see how the skill chooses text, motion, and effects.
+MonoGold lets you review the plan and still frames from your footage before Codex exports the finished video. See the [setup guide](jap-monogold/SKILL.md#one-time-installation) or the [full editing prompt](jap-monogold/Video%20Editing%20Prompt.txt) for more detail.
