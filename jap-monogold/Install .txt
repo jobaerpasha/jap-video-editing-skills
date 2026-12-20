@@ -1,0 +1,21 @@
+Install the JAP MonoGold skill from the provided folder.
+
+Read SKILL.md completely and follow its installation instructions.
+
+1. Install JAP MonoGold as a reusable Codex skill.
+2. Check all existing dependencies before installing anything.
+3. Install missing Python, Node.js, FFmpeg and FFprobe dependencies.
+4. Run the included setup script.
+5. Download and configure Whisper Large V3 for local transcription.
+6. Configure GPU acceleration if compatible, otherwise use CPU.
+7. Verify all fonts, SVG assets and the TextMotion animation library.
+8. Test transcription and validate the skill installation.
+
+Do not reinstall working dependencies or download an existing model again.
+
+Resolve installation errors automatically wherever possible.
+
+After successful installation, confirm that JAP MonoGold is ready
+and provide its installation path.
+
+Do not start editing any video yet.

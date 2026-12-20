@@ -1,0 +1,4 @@
+interface:
+  display_name: "JAP MonoGold"
+  short_description: "Plan and edit monochrome reels with gold word reveals"
+  default_prompt: "Use $jap-monogold to analyze my footage and transcript. Present the scene plan first. Wait for my go-ahead before generating frames and again before making the video."

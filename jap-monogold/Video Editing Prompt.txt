@@ -1,0 +1,49 @@
+Use $jap-monogold to edit the attached video.
+
+Read the complete SKILL.md and all relevant reference files
+before starting.
+
+Follow the JAP MonoGold editing style and creative direction.
+
+Always follow these three stages in order.
+
+STAGE 1 — PLAN
+
+Analyze the entire video and transcribe the audio using
+Whisper Large V3 with word-level timestamps.
+
+Understand the script, context, emotions, original cut points
+and speaker positioning.
+
+Create a detailed scene-by-scene editing plan covering typography,
+animations, graphics, transitions, color grading and pacing.
+
+Wait for my approval.
+
+STAGE 2 — FRAME
+
+Generate visual preview frames for the entire video using
+the actual source footage.
+
+Show all distinct compositions, text placements, graphic designs
+and important animation states.
+
+Wait for my approval.
+
+STAGE 3 — VIDEO MAKING
+
+Produce the complete video according to the approved frames
+and editing plan.
+
+Maintain the original aspect ratio, resolution and frame rate.
+Export the highest-quality version possible.
+
+Review the complete rendered video and fix any mistakes
+before delivery.
+
+Follow all saved JAP MonoGold preferences.
+
+Make creative decisions according to the content.
+Never force unnecessary icons, animations or effects.
+
+Do not skip any approval stage.
